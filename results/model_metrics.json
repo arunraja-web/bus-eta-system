@@ -1,0 +1,50 @@
+{
+  "Historical Average": {
+    "MAE": 0.552,
+    "RMSE": 1.215,
+    "MAPE": 43.22,
+    "Training_Time_s": 0.044,
+    "Inference_ms": 0.0808,
+    "Improvement_Pct": 0.0
+  },
+  "Random Forest": {
+    "MAE": 0.638,
+    "RMSE": 1.191,
+    "MAPE": 57.46,
+    "Training_Time_s": 2.77,
+    "Inference_ms": 0.0039,
+    "Improvement_Pct": -15.65
+  },
+  "XGBoost": {
+    "MAE": 0.586,
+    "RMSE": 1.131,
+    "MAPE": 49.66,
+    "Training_Time_s": 1.59,
+    "Inference_ms": 0.001,
+    "Improvement_Pct": -6.11
+  },
+  "LSTM": {
+    "MAE": 0.861,
+    "RMSE": 1.592,
+    "MAPE": 64.07,
+    "Training_Time_s": 52.88,
+    "Inference_ms": 0.0489,
+    "Improvement_Pct": -56.02
+  },
+  "ST-GNN": {
+    "MAE": 0.524,
+    "RMSE": 1.069,
+    "MAPE": 39.93,
+    "Training_Time_s": 35.02,
+    "Inference_ms": 0.0305,
+    "Improvement_Pct": 5.06
+  },
+  "ST-GNN with Temporal Attention (Proposed)": {
+    "MAE": 0.504,
+    "RMSE": 1.054,
+    "MAPE": 36.13,
+    "Training_Time_s": 120.25,
+    "Inference_ms": 0.0599,
+    "Improvement_Pct": 8.68
+  }
+}

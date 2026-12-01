@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Large raw & downloaded dataset files (re-downloadable via dataset/download_dataset.py)
+dataset/*.zip
+dataset/segment_level_data/
+dataset/gtfs_data/
+dataset/processed/*.parquet
+
+# Local SQLite database (auto-generated on startup by backend/database/seed_data.py)
+transit_system.db
+*.db-journal
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

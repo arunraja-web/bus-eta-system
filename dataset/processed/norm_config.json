@@ -1,0 +1,53 @@
+{
+  "feature_cols": [
+    "segment_distance_km",
+    "dwell_min",
+    "hour",
+    "minute",
+    "day_of_week",
+    "is_weekend",
+    "is_rush_hour",
+    "sin_hour",
+    "cos_hour",
+    "sin_day",
+    "cos_day",
+    "lag1_time",
+    "lag2_time",
+    "lag3_time"
+  ],
+  "mean": {
+    "segment_distance_km": 0.5476639866828918,
+    "dwell_min": 0.4992498412698412,
+    "hour": 13.432933333333333,
+    "minute": 29.563828571428573,
+    "day_of_week": 2.830142857142857,
+    "is_weekend": 0.26045714285714283,
+    "is_rush_hour": 0.3816095238095238,
+    "sin_hour": -0.13523214714912574,
+    "cos_hour": -0.4277430211772761,
+    "sin_day": 0.03879350224023917,
+    "cos_day": 0.027619372088283918,
+    "lag1_time": 1.6273438095238095,
+    "lag2_time": 1.687778095238095,
+    "lag3_time": 1.7276498412698413
+  },
+  "std": {
+    "segment_distance_km": 0.38141724467277527,
+    "dwell_min": 1.1065414770072544,
+    "hour": 4.471586180291541,
+    "minute": 17.29021720994011,
+    "day_of_week": 2.0006513236178662,
+    "is_weekend": 0.43888615161345207,
+    "is_rush_hour": 0.48578384352771575,
+    "sin_hour": 0.7174251835849407,
+    "cos_hour": 0.5329698747280242,
+    "sin_day": 0.7022826103684431,
+    "cos_day": 0.7103104053480606,
+    "lag1_time": 1.790122098206494,
+    "lag2_time": 2.039862169844722,
+    "lag3_time": 2.2428734849962355
+  },
+  "target_mean": 1.6407077777777779,
+  "target_std": 1.8310086240686654,
+  "num_nodes": 201
+}

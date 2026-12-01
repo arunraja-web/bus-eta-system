@@ -1,0 +1,7 @@
+Model,MAE,RMSE,MAPE,Training_Time_s,Inference_ms,Improvement_Pct
+Historical Average,0.552,1.215,43.22,0.044,0.0808,0.0
+Random Forest,0.638,1.191,57.46,2.77,0.0039,-15.65
+XGBoost,0.586,1.131,49.66,1.59,0.001,-6.11
+LSTM,0.861,1.592,64.07,52.88,0.0489,-56.02
+ST-GNN,0.524,1.069,39.93,35.02,0.0305,5.06
+ST-GNN with Temporal Attention (Proposed),0.504,1.054,36.13,120.25,0.0599,8.68
